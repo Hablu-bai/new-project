@@ -1,0 +1,41 @@
+.foot{
+	position: bottom;
+	padding-bottom: 2px;
+	padding-top: 12px;
+	width: 100%;
+}
+.log{
+	height: 50px;
+	width: 50px;
+	border: 3px solid #5DE2E7;
+	border-radius: 25px;
+}
+.well{
+	word-spacing: 10px;
+	letter-spacing: 2px;
+	color: #22F60B;
+	background-color: #082E3E;
+	box-shadow: 0 4px 8px  #31B4EC;
+}
+.bordar{
+	border-bottom: 3px solid green;
+}
+.bbox{
+	width: 200px;
+	height: 100%;
+	background-color: #0E3110;
+	box-shadow: 5px 5px 10px #27B774;
+	border-bottom: 4px solid green;
+	border-left: 10px solid #1E1B6F;
+	border-radius: 5px;
+}
+.back{
+	background-image: url("image/back.jpg");
+	
+}
+.sadow{
+	filter: drop-shadow(8px 8px 10px gray);
+}
+.contact{
+	background-image: url("image/contactus.jpeg");
+}
